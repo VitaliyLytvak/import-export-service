@@ -11,7 +11,7 @@ permissions:
   packages: write
 
 env:
-  IMAGE_NAME: ghcr.io/${{ github.repository_owner }}/import-export-service
+  IMAGE_NAME: ghcr.io/vitaliylytvak/import-export-service
 
 jobs:
   test:
